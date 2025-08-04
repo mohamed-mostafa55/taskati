@@ -27,7 +27,7 @@ class _SplashScreenState extends State<SplashScreen> {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
            Image.asset("assets/images/splash_icon gif.gif"),
-            SizedBox(height: 18.h,),
+            SizedBox(height: 19.h,),
             Text("Taskati",style: TextStyle(
               fontSize: 18.sp,
               fontWeight: FontWeight.bold,
