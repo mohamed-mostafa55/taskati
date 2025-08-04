@@ -29,7 +29,7 @@ class _SplashScreenState extends State<SplashScreen> {
            Image.asset("assets/images/splash_icon gif.gif"),
             SizedBox(height: 19.h,),
             Text("Taskati",style: TextStyle(
-              fontSize: 18.sp,
+              fontSize: 19.sp,
               fontWeight: FontWeight.bold,
             ),),
             SizedBox(height: 30.h,),
